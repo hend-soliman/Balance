@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balance</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class=" container p-3 d-flex flex-wrap gap-3">
+        <div class="col-6 p-3 border shadow bg-white rounded">
+            <div class=" d-flex align-items-center gap-3">
+              <h1> Your Balance Is : <span id="balanceSpan">------</span></h1>
+              <button class="btn btn-primary" onclick="showBalance()">Show Balance</button>
+            </div>
+          
+            <div class="col-12 d-flex gap-3">
+                <input placeholder="Enter Amount " class="form-control"/>
+              <button class=" btn btn-success" onclick="deposit()">Deposit</button>
+              <button class=" btn btn-danger" onclick="withdraw()">Withdraw</button>
+              <button class="btn btn-dark" onclick=" showHistory()">show History</button>
+            </div>
+        </div>
+          <table class=" table table-dark">
+                <thead>
+                    <tr>
+                        <td>#</td>
+                        <td>Befor Balance</td>
+                        <td>amount</td>
+                        <td>type</td>
+                        <td>After Balance</td>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+    </div>
+
+    <script src="./index.js"> </script>
+</body>
+</html>
